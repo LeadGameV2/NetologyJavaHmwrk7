@@ -16,9 +16,7 @@ public class CardDeliveryTest {
 
     @BeforeAll
     static void setUp() {
-        Configuration.browser = "chrome";
-        Configuration.headless = true; // для CI
-        Configuration.timeout = 10000; // 10 секунд
+
     }
 
     @Test
